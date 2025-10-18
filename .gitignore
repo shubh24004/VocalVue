@@ -1,0 +1,12 @@
+Include:
+data/
+!data/.gitkeep
+!data/TESS_metadata.csv
+models/
+!models/.gitkeep
+pycache/
+*.pyc
+.venv/
+.vscode/
+.idea/
+*.wav
